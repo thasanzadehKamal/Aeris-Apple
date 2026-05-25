@@ -1,0 +1,16 @@
+{
+  "short_name": "AerisApple",
+  "name": "AerisApple Premium E-Store",
+  "icons": [
+    {
+      "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuB5d9GIBqGWbnkxgNR6WWvdQF5uCwVA4rma51hpU306wG66fP6MMLT1IAKtxi-nh8ALT1yfamyEoZ5EkXwyIA_ZEvJxaDEmIKx-f14i94t-5wvucK_QJ2RoXhZeS3i8VpGuZvGG4luKVfKvM4H-KBaLqFsxikqy9QySKQz05DAyzVi-klUcU7IjfMAq3l_sN3IqKb-fKGcBIiXfycnB23z-qg9ofTIgL0w8W2y5f0ztnnD3NjKiHXrx7qcWaFMEF3YHb39gXIhDscEJ",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0c0c0e",
+  "theme_color": "#0c0c0e",
+  "display": "standalone",
+  "orientation": "portrait"
+}

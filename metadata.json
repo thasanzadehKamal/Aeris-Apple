@@ -1,0 +1,6 @@
+{
+  "name": "AerisApple E-Store",
+  "description": "An elegant, highly interactive Apple catalog and e-store web application styled in dark-mode glassmorphism with English and Azerbaijani support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

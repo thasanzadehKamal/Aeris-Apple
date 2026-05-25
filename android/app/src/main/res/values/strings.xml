@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">AerisApple</string>
+    <string name="title_activity_main">AerisApple</string>
+    <string name="package_name">com.aerisapple.estore</string>
+    <string name="custom_url_scheme">com.aerisapple.estore</string>
+</resources>
